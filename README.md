@@ -3070,6 +3070,7 @@ Jump to: [Abu Dhabi](#abu-dhabi), [Amsterdam](#amsterdam), [Athens](#athens), [A
 |Name|LinkedIn|Founded|Employees|Followers|Industry|
 |-|-|-|-|-|-|
 |[Meilisearch](https://www.meilisearch.com)|[Link](https://linkedin.com/company/meilisearch)|N/A|20|4.2k|Software Development|
+|[Proofile](https://proofile.ai)|N/A|2026|1-10|N/A|OSINT & Due Diligence Search|
 
 ### Paris - 🔬 Science & Engineering
 |Name|LinkedIn|Founded|Employees|Followers|Industry|

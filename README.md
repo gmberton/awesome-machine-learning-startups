@@ -2701,6 +2701,7 @@ Jump to: [Abu Dhabi](#abu-dhabi), [Amsterdam](#amsterdam), [Athens](#athens), [A
 |[Forge](https://www.forgehq.com/)|[Link](https://linkedin.com/company/forgehq)|2023|7|1.3k|Truck Transportation|
 |[Avina](http://avina.io)|[Link](https://linkedin.com/company/avinaio)|N/A|4|1.3k|Software Development|
 |[Version Story Compare](https://www.versionstory.com/)|[Link](https://linkedin.com/company/version-story)|2021|12|1.1k|Software Development|
+|[Autotouch AI](https://www.autotouch.ai)|[Link](https://www.linkedin.com/company/102871877/)|2024|N/A|N/A|Software Development|
 
 ### New York - 🧠 AI Infrastructure
 |Name|LinkedIn|Founded|Employees|Followers|Industry|

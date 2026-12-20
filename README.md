@@ -504,6 +504,7 @@ Jump to: [Abu Dhabi](#abu-dhabi), [Amsterdam](#amsterdam), [Athens](#athens), [A
 |[Synthflow AI](https://synthflow.ai)|[Link](https://linkedin.com/company/synthflowai)|2023|56|15k|Software Development|
 |[Mirelo](https://www.mirelo.ai/)|[Link](https://linkedin.com/company/mirelo-ai)|N/A|36|9.4k|Software Development|
 |[telli](https://hi.telli.com/li)|[Link](https://linkedin.com/company/tellitechnologies)|N/A|51|9.1k|Software Development|
+| ReMynd | [remyndai.com](https://remyndai.com) | Local photographic memory for your Mac and your AI agents. | - | - | - |
 
 ### Berlin - 💬 Chatbots & Customer Service
 |Name|LinkedIn|Founded|Employees|Followers|Industry|

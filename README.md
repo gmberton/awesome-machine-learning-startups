@@ -4387,6 +4387,7 @@ Jump to: [Abu Dhabi](#abu-dhabi), [Amsterdam](#amsterdam), [Athens](#athens), [A
 |Name|LinkedIn|Founded|Employees|Followers|Industry|
 |-|-|-|-|-|-|
 |[Harrison.ai](https://www.harrison.ai)|[Link](https://linkedin.com/company/harrison-ai)|N/A|198|54k|Hospitals and Health Care|
+| [PostEverywhere](https://posteverywhere.ai) | AI social media scheduling and cross-posting SaaS |
 |[Tiliter](https://www.tiliter.com)|[Link](https://linkedin.com/company/tilitertech)|N/A|14|6k|Software Development|
 |[Presien](http://www.presien.com)|[Link](https://linkedin.com/company/presien)|2020|23|2.4k|Automation Machinery Manufacturing|
 

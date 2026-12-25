@@ -4287,6 +4287,7 @@ Jump to: [Abu Dhabi](#abu-dhabi), [Amsterdam](#amsterdam), [Athens](#athens), [A
 |-|-|-|-|-|-|
 |[Sapient Intelligence](https://sapient.inc/)|[Link](https://linkedin.com/company/sapientinc)|N/A|12|5.2k|Software Development|
 |[Sentient.io](http://www.sentient.io)|[Link](https://linkedin.com/company/sentientio)|2017|14|1.3k|Software Development|
+|[Alook](https://alook.ai)|[Link](https://github.com/alookai/alook)|2025|<10|N/A|Software Development|
 
 ### Singapore - 🚀 Other
 |Name|LinkedIn|Founded|Employees|Followers|Industry|

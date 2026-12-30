@@ -260,6 +260,7 @@ Jump to: [Abu Dhabi](#abu-dhabi), [Amsterdam](#amsterdam), [Athens](#athens), [A
 |-|-|-|-|-|-|
 |[Mihup.ai](https://mihup.ai/)|[Link](https://linkedin.com/company/mihup)|2016|121|23k|Software Development|
 |[Slang Labs](https://www.slanglabs.in)|[Link](https://linkedin.com/company/slanglabs)|2017|6|3.3k|Software Development|
+|[Verpeak](https://verpeak.com)|[Link](https://www.linkedin.com/company/145612759)|2026|N/A|N/A|Software Development|
 
 ### Bangalore - 🤖 Robotics
 |Name|LinkedIn|Founded|Employees|Followers|Industry|

@@ -747,6 +747,11 @@ Jump to: [Abu Dhabi](#abu-dhabi), [Amsterdam](#amsterdam), [Athens](#athens), [A
 |-|-|-|-|-|-|
 |[Hiflylabs](http://hiflylabs.com)|[Link](https://linkedin.com/company/hiflylabs)|2015|215|5.5k|IT Services and IT Consulting|
 
+### Budapest - 💰 Business
+|Name|LinkedIn|Founded|Employees|Followers|Industry|
+|-|-|-|-|-|-|
+|[WareRushAI](https://warerushai.com)|[Link](https://www.linkedin.com/company/warerushai)|2025|N/A|N/A|Software Development|
+
 ## Buenos Aires
 ### Buenos Aires - 💉 Medicine
 |Name|LinkedIn|Founded|Employees|Followers|Industry|
